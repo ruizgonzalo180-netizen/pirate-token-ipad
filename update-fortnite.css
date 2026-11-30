@@ -1,0 +1,25 @@
+#boot.fortnite-updated-boot #bootArt,
+#boot.fortnite-updated-boot[data-step="epic"] #bootArt,
+.updated-boot-film{position:absolute;left:50%;top:50%;width:var(--game-w);height:var(--game-h);transform:translate(-50%,-50%);object-fit:contain;background:#171717}
+.portrait-game #boot.fortnite-updated-boot #bootArt,
+.portrait-game .updated-boot-film{transform:translate(-50%,-50%) rotate(90deg)}
+.updated-boot-film{z-index:1;pointer-events:none}
+.updated-lobby-film{object-fit:fill}
+.game-layer .updated-mode-button{background:#ffbd70;color:#352419;padding:0 .6cqw;text-align:left;font-weight:850;font-size:1.35cqw;border-radius:.5cqw}
+.updated-native-button{color:#19243e;background:#a8b5e8;border-radius:.6cqw;padding:.6cqw 1.3cqw;font-weight:950;font-size:1.35cqw;text-transform:uppercase}
+.updated-stop-emote{position:absolute;right:15.1%;bottom:2.5%;height:4.8%;z-index:5;background:#ffb252;color:#492b15}
+.updated-shelves{clip-path:inset(9% 0 9.3% 0);touch-action:none}
+.updated-category-dot:focus-visible{outline:.22cqw solid white;outline-offset:-.12cqw}
+.updated-category-list{display:grid;grid-template-columns:1fr 1fr;gap:.6cqw}
+.updated-category-list [aria-pressed="true"]{background:#ffdf35}
+.updated-shop-loading{position:absolute;right:3%;top:18%;font-size:1.5cqw;color:#eff8ff}
+.updated-detail-top{position:absolute;left:3%;right:3%;top:3%;display:flex;align-items:center;gap:2cqw;font-size:1.6cqw}
+.updated-detail-visual{position:absolute;left:5%;top:16%;width:51%;height:72%;display:grid;place-items:center}
+.updated-detail-visual img{max-width:100%;max-height:100%;object-fit:contain;border-radius:1cqw;box-shadow:0 1.5cqw 3cqw #001a3f55}
+.updated-detail-info{position:absolute;left:61%;top:27%;right:5%;display:grid;gap:1.5cqw;justify-items:start}
+.updated-detail-info h1{font-size:3.7cqw;line-height:1.02;text-transform:uppercase}
+.updated-detail-info small{font-size:1.15cqw;opacity:.82;letter-spacing:.06em;text-transform:uppercase}
+.updated-item-price{font-size:1.8cqw;font-weight:850}
+.fortnite-updated .game-layer.detail{background:radial-gradient(ellipse at 25% 35%,#089dce,#074c9c 57%,#051746)}
+.fortnite-updated .spot:focus-visible{outline:.2cqw solid white;outline-offset:-.2cqw;background:#ffffff15}
+@media(prefers-reduced-motion:reduce){.updated-shelves .tablet-strip{transition:none!important}}

@@ -1,0 +1,792 @@
+{
+  "categories": [
+    {
+      "key": "scott",
+      "name": "Scott Pilgrim",
+      "image": "fortnite-shop-scott.jpg",
+      "items": [
+        {
+          "id": "scott-bundle",
+          "name": "Scott Pilgrim Bundle",
+          "image": "fortnite-item-scott-bundle.jpg",
+          "price": "3,200",
+          "hit": [
+            19.858781994704326,
+            22.177419354838708,
+            49.33804060017653,
+            21.370967741935484
+          ]
+        },
+        {
+          "id": "scott",
+          "name": "Scott Pilgrim",
+          "image": "fortnite-item-scott.jpg",
+          "price": "1,500",
+          "hit": [
+            19.858781994704326,
+            48.185483870967744,
+            24.271844660194176,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "ramona",
+          "name": "Ramona Flowers",
+          "image": "fortnite-item-ramona.jpg",
+          "price": "1,500",
+          "hit": [
+            44.83671668137688,
+            48.185483870967744,
+            24.271844660194176,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "scott-1up",
+          "name": "Scott's 1-UP!",
+          "image": "fortnite-item-scott-1up.jpg",
+          "price": "300",
+          "hit": [
+            19.858781994704326,
+            74.1263440860215,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "power-of-love",
+          "name": "The Power of Love",
+          "image": "fortnite-item-power-of-love.jpg",
+          "price": "800",
+          "hit": [
+            32.3477493380406,
+            74.1263440860215,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "loves-level-up",
+          "name": "Love's Level Up",
+          "image": "fortnite-item-loves-level-up.jpg",
+          "price": "300",
+          "hit": [
+            44.83671668137688,
+            74.1263440860215,
+            11.827007943512797,
+            17.06989247311828
+          ]
+        },
+        {
+          "id": "large-hammer",
+          "name": "Large Hammer",
+          "image": "fortnite-item-large-hammer.jpg",
+          "price": "800",
+          "hit": [
+            57.325684024713155,
+            74.1263440860215,
+            11.827007943512797,
+            17.06989247311828
+          ]
+        }
+      ]
+    },
+    {
+      "key": "scott-items",
+      "name": "Scott Pilgrim · Items",
+      "image": "fortnite-shop-scott-items.jpg",
+      "items": [
+        {
+          "id": "scott",
+          "name": "Scott Pilgrim",
+          "image": "fortnite-item-scott.jpg",
+          "price": "1,500",
+          "hit": [
+            19.858781994704326,
+            16.599462365591396,
+            24.271844660194176,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "ramona",
+          "name": "Ramona Flowers",
+          "image": "fortnite-item-ramona.jpg",
+          "price": "1,500",
+          "hit": [
+            44.83671668137688,
+            16.599462365591396,
+            24.271844660194176,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "scott-1up",
+          "name": "Scott's 1-UP!",
+          "image": "fortnite-item-scott-1up.jpg",
+          "price": "300",
+          "hit": [
+            19.858781994704326,
+            42.60752688172043,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "power-of-love",
+          "name": "The Power of Love",
+          "image": "fortnite-item-power-of-love.jpg",
+          "price": "800",
+          "hit": [
+            32.3477493380406,
+            42.60752688172043,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "loves-level-up",
+          "name": "Love's Level Up",
+          "image": "fortnite-item-loves-level-up.jpg",
+          "price": "300",
+          "hit": [
+            44.83671668137688,
+            42.60752688172043,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "large-hammer",
+          "name": "Large Hammer",
+          "image": "fortnite-item-large-hammer.jpg",
+          "price": "800",
+          "hit": [
+            57.325684024713155,
+            42.60752688172043,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "titanium-baseball",
+          "name": "Titanium Baseba...",
+          "image": "fortnite-item-titanium-baseball.jpg",
+          "price": "500",
+          "hit": [
+            19.858781994704326,
+            68.54838709677419,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "scotts-bass",
+          "name": "Scott's Bass",
+          "image": "fortnite-item-scotts-bass.jpg",
+          "price": "800",
+          "hit": [
+            32.3477493380406,
+            68.54838709677419,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "ramonas-drums",
+          "name": "Ramona's Drums",
+          "image": "fortnite-item-ramonas-drums.jpg",
+          "price": "800",
+          "hit": [
+            44.83671668137688,
+            68.54838709677419,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "black-sheep",
+          "name": "Black Sheep",
+          "image": "fortnite-item-black-sheep.jpg",
+          "price": "500",
+          "hit": [
+            57.325684024713155,
+            68.54838709677419,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        }
+      ]
+    },
+    {
+      "key": "puss",
+      "name": "Puss in Boots",
+      "image": "fortnite-shop-puss.jpg",
+      "items": [
+        {
+          "id": "puss-bundle",
+          "name": "Puss in Boots Bundle",
+          "image": "fortnite-item-puss-bundle.jpg",
+          "price": "2,400",
+          "hit": [
+            19.858781994704326,
+            22.24462365591398,
+            49.33804060017653,
+            21.572580645161292
+          ]
+        },
+        {
+          "id": "puss",
+          "name": "Puss in Boots",
+          "image": "fortnite-item-puss.jpg",
+          "price": "1,500",
+          "hit": [
+            19.858781994704326,
+            48.252688172043015,
+            24.271844660194176,
+            21.572580645161292
+          ]
+        },
+        {
+          "id": "death",
+          "name": "Death (Puss in Boots)",
+          "image": "fortnite-item-death.jpg",
+          "price": "1,500",
+          "hit": [
+            44.83671668137688,
+            48.252688172043015,
+            24.271844660194176,
+            21.572580645161292
+          ]
+        },
+        {
+          "id": "puss-slippers",
+          "name": "Puss in Slippers",
+          "image": "fortnite-item-puss-slippers.jpg",
+          "price": "1,000",
+          "hit": [
+            19.858781994704326,
+            74.19354838709677,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "bounty-boots",
+          "name": "Bounty in Boots",
+          "image": "fortnite-item-bounty-boots.jpg",
+          "price": "300",
+          "hit": [
+            32.3477493380406,
+            74.19354838709677,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "stalking-death",
+          "name": "Stalking Death",
+          "image": "fortnite-item-stalking-death.jpg",
+          "price": "400",
+          "hit": [
+            44.83671668137688,
+            74.19354838709677,
+            11.827007943512797,
+            17.00268817204301
+          ]
+        },
+        {
+          "id": "death-sickles",
+          "name": "Death's Sickles",
+          "image": "fortnite-item-death-sickles.jpg",
+          "price": "500",
+          "hit": [
+            57.325684024713155,
+            74.19354838709677,
+            11.827007943512797,
+            17.00268817204301
+          ]
+        }
+      ]
+    },
+    {
+      "key": "puss-items",
+      "name": "Puss in Boots · Items",
+      "image": "fortnite-shop-puss-items.jpg",
+      "items": [
+        {
+          "id": "puss",
+          "name": "Puss in Boots",
+          "image": "fortnite-item-puss.jpg",
+          "price": "1,500",
+          "hit": [
+            19.858781994704326,
+            22.916666666666664,
+            24.271844660194176,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "death",
+          "name": "Death (Puss in Boots)",
+          "image": "fortnite-item-death.jpg",
+          "price": "1,500",
+          "hit": [
+            44.83671668137688,
+            22.916666666666664,
+            24.271844660194176,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "puss-slippers",
+          "name": "Puss in Slippers",
+          "image": "fortnite-item-puss-slippers.jpg",
+          "price": "1,000",
+          "hit": [
+            19.858781994704326,
+            48.79032258064516,
+            11.827007943512797,
+            21.63978494623656
+          ]
+        },
+        {
+          "id": "bounty-boots",
+          "name": "Bounty in Boots",
+          "image": "fortnite-item-bounty-boots.jpg",
+          "price": "300",
+          "hit": [
+            32.3477493380406,
+            48.79032258064516,
+            11.827007943512797,
+            21.63978494623656
+          ]
+        },
+        {
+          "id": "stalking-death",
+          "name": "Stalking Death",
+          "image": "fortnite-item-stalking-death.jpg",
+          "price": "400",
+          "hit": [
+            44.83671668137688,
+            48.79032258064516,
+            11.827007943512797,
+            21.63978494623656
+          ]
+        },
+        {
+          "id": "death-sickles",
+          "name": "Death's Sickles",
+          "image": "fortnite-item-death-sickles.jpg",
+          "price": "500",
+          "hit": [
+            57.325684024713155,
+            48.79032258064516,
+            11.827007943512797,
+            21.63978494623656
+          ]
+        }
+      ]
+    },
+    {
+      "key": "bestsellers",
+      "name": "Today's Best Sellers",
+      "image": "fortnite-shop-bestsellers.jpg",
+      "items": [
+        {
+          "id": "doki-bundle",
+          "name": "Doki Doki Literature Club! Bundle",
+          "image": "fortnite-item-doki-bundle.jpg",
+          "price": "1,800",
+          "hit": [
+            19.858781994704326,
+            22.71505376344086,
+            36.80494263018535,
+            21.572580645161292
+          ]
+        },
+        {
+          "id": "ivory-queen",
+          "name": "Ivory Queen",
+          "image": "fortnite-item-ivory-queen.jpg",
+          "price": "1,200",
+          "hit": [
+            57.325684024713155,
+            22.71505376344086,
+            11.827007943512797,
+            21.572580645161292
+          ]
+        },
+        {
+          "id": "jabba-switchway",
+          "name": "Jabba Switchway",
+          "image": "fortnite-item-jabba-switchway.jpg",
+          "price": "500",
+          "hit": [
+            69.81465136804943,
+            22.71505376344086,
+            11.827007943512797,
+            21.572580645161292
+          ]
+        }
+      ]
+    },
+    {
+      "key": "clover",
+      "name": "Black Clover",
+      "image": "fortnite-shop-clover.jpg",
+      "items": [
+        {
+          "id": "clover-bundle",
+          "name": "Black Clover Bundle",
+          "image": "fortnite-item-clover-bundle.jpg",
+          "price": "3,800",
+          "hit": [
+            19.858781994704326,
+            22.11021505376344,
+            36.80494263018535,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "asta",
+          "name": "Asta",
+          "image": "fortnite-item-asta.jpg",
+          "price": "2,000",
+          "hit": [
+            57.325684024713155,
+            22.11021505376344,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "asta-grimoire",
+          "name": "Asta's Grimoire",
+          "image": "fortnite-item-asta-grimoire.jpg",
+          "price": "300",
+          "hit": [
+            19.858781994704326,
+            48.11827956989247,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "asta-demon-slayer",
+          "name": "Asta's Demon-Sl...",
+          "image": "fortnite-item-asta-demon-slayer.jpg",
+          "price": "800",
+          "hit": [
+            32.3477493380406,
+            48.11827956989247,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "asta-devil-wings",
+          "name": "Asta's Devil Wings",
+          "image": "fortnite-item-asta-devil-wings.jpg",
+          "price": "300",
+          "hit": [
+            44.83671668137688,
+            48.11827956989247,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "anti-magic",
+          "name": "Anti-Magic",
+          "image": "fortnite-item-anti-magic.jpg",
+          "price": "500",
+          "hit": [
+            57.325684024713155,
+            48.11827956989247,
+            11.827007943512797,
+            21.438172043010752
+          ]
+        },
+        {
+          "id": "noelle",
+          "name": "Noelle",
+          "image": "fortnite-item-noelle.jpg",
+          "price": "1,800",
+          "hit": [
+            19.858781994704326,
+            74.1263440860215,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "noelle-grimoire",
+          "name": "Noelle's Grimoire",
+          "image": "fortnite-item-noelle-grimoire.jpg",
+          "price": "300",
+          "hit": [
+            32.3477493380406,
+            74.1263440860215,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "noelle-wand",
+          "name": "Noelle's Wand",
+          "image": "fortnite-item-noelle-wand.jpg",
+          "price": "800",
+          "hit": [
+            44.83671668137688,
+            74.1263440860215,
+            11.827007943512797,
+            17.06989247311828
+          ]
+        },
+        {
+          "id": "yuno",
+          "name": "Yuno",
+          "image": "fortnite-item-yuno.jpg",
+          "price": "1,600",
+          "hit": [
+            57.325684024713155,
+            74.1263440860215,
+            11.827007943512797,
+            17.06989247311828
+          ]
+        }
+      ]
+    },
+    {
+      "key": "clover-items",
+      "name": "Black Clover · Items",
+      "image": "fortnite-shop-clover-items.jpg",
+      "items": [
+        {
+          "id": "asta-grimoire",
+          "name": "Asta's Grimoire",
+          "image": "fortnite-item-asta-grimoire.jpg",
+          "price": "300",
+          "hit": [
+            19.858781994704326,
+            22.58064516129032,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "asta-demon-slayer",
+          "name": "Asta's Demon-Sl...",
+          "image": "fortnite-item-asta-demon-slayer.jpg",
+          "price": "800",
+          "hit": [
+            32.3477493380406,
+            22.58064516129032,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "asta-devil-wings",
+          "name": "Asta's Devil Wings",
+          "image": "fortnite-item-asta-devil-wings.jpg",
+          "price": "300",
+          "hit": [
+            44.83671668137688,
+            22.58064516129032,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "anti-magic",
+          "name": "Anti-Magic",
+          "image": "fortnite-item-anti-magic.jpg",
+          "price": "500",
+          "hit": [
+            57.325684024713155,
+            22.58064516129032,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "noelle",
+          "name": "Noelle",
+          "image": "fortnite-item-noelle.jpg",
+          "price": "1,800",
+          "hit": [
+            19.858781994704326,
+            48.58870967741936,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "noelle-grimoire",
+          "name": "Noelle's Grimoire",
+          "image": "fortnite-item-noelle-grimoire.jpg",
+          "price": "300",
+          "hit": [
+            32.3477493380406,
+            48.58870967741936,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "noelle-wand",
+          "name": "Noelle's Wand",
+          "image": "fortnite-item-noelle-wand.jpg",
+          "price": "800",
+          "hit": [
+            44.83671668137688,
+            48.58870967741936,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "yuno",
+          "name": "Yuno",
+          "image": "fortnite-item-yuno.jpg",
+          "price": "1,600",
+          "hit": [
+            57.325684024713155,
+            48.58870967741936,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "yuno-grimoire",
+          "name": "Yuno's Grimoire",
+          "image": "fortnite-item-yuno-grimoire.jpg",
+          "price": "300",
+          "hit": [
+            19.858781994704326,
+            74.46236559139786,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "spirit-boreas",
+          "name": "Spirit of Boreas",
+          "image": "fortnite-item-spirit-boreas.jpg",
+          "price": "500",
+          "hit": [
+            32.3477493380406,
+            74.46236559139786,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "anti-magic-boost",
+          "name": "Anti-Magic Boost",
+          "image": "fortnite-item-anti-magic-boost.jpg",
+          "price": "400",
+          "hit": [
+            44.83671668137688,
+            74.46236559139786,
+            11.827007943512797,
+            16.733870967741936
+          ]
+        },
+        {
+          "id": "anti-magic-trail",
+          "name": "Anti-Magic Trail",
+          "image": "fortnite-item-anti-magic-trail.jpg",
+          "price": "300",
+          "hit": [
+            57.325684024713155,
+            74.46236559139786,
+            11.827007943512797,
+            16.733870967741936
+          ]
+        }
+      ]
+    },
+    {
+      "key": "clover-bottom",
+      "name": "Black Clover · Vehicles",
+      "image": "fortnite-shop-clover-bottom.jpg",
+      "items": [
+        {
+          "id": "yuno-grimoire",
+          "name": "Yuno's Grimoire",
+          "image": "fortnite-item-yuno-grimoire.jpg",
+          "price": "300",
+          "hit": [
+            19.858781994704326,
+            22.11021505376344,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "spirit-boreas",
+          "name": "Spirit of Boreas",
+          "image": "fortnite-item-spirit-boreas.jpg",
+          "price": "500",
+          "hit": [
+            32.3477493380406,
+            22.11021505376344,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "anti-magic-boost",
+          "name": "Anti-Magic Boost",
+          "image": "fortnite-item-anti-magic-boost.jpg",
+          "price": "400",
+          "hit": [
+            44.83671668137688,
+            22.11021505376344,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "anti-magic-trail",
+          "name": "Anti-Magic Trail",
+          "image": "fortnite-item-anti-magic-trail.jpg",
+          "price": "300",
+          "hit": [
+            57.325684024713155,
+            22.11021505376344,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "anti-magic-wheels",
+          "name": "Anti-Magic Whe...",
+          "image": "fortnite-item-anti-magic-wheels.jpg",
+          "price": "700",
+          "hit": [
+            19.858781994704326,
+            48.05107526881721,
+            11.827007943512797,
+            21.50537634408602
+          ]
+        },
+        {
+          "id": "nissan-clover",
+          "name": "Nissan GT-R NISMO + Black Clover",
+          "image": "fortnite-item-nissan-clover.jpg",
+          "price": "2,800",
+          "hit": [
+            32.3477493380406,
+            48.05107526881721,
+            24.315975286849074,
+            21.50537634408602
+          ]
+        }
+      ]
+    }
+  ]
+}

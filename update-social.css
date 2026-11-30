@@ -1,0 +1,33 @@
+.tt-story-ring{border:2px solid transparent!important;padding:4px!important;border-radius:50%;background:linear-gradient(white,white) padding-box,linear-gradient(140deg,#29bce8,#8ae5b2) border-box!important;box-shadow:0 0 0 2px #fff;line-height:0}
+.tt-story-ring .tt-profile-avatar{display:block;width:96px;height:96px}
+.tt-portal{display:block;color:#111;text-decoration:none;font-size:13px;line-height:20px}
+.tt-bio .tt-board{display:flex!important;margin:1px auto 5px!important}
+.tt-posts button{position:relative;overflow:hidden}
+.tt-posts .tt-pinned{position:absolute;top:3px;left:3px;background:#fe2c55;color:#fff;padding:2px 4px;border-radius:2px;font-size:12px;z-index:1}
+.tt-posts .tt-view-count{position:absolute;bottom:3px;left:5px;color:#fff;text-shadow:0 1px 3px #000;font-size:12px;z-index:1;line-height:18px}
+.tt-posts .tt-partial-post{align-self:stretch}.tt-posts .tt-partial-post img{aspect-ratio:131/176;height:100%;object-fit:cover}
+.tt-results-group .tt-posts{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:12px}
+.tt-results-group .tt-posts button{border-radius:7px}
+.tt-results-group .tt-posts img{aspect-ratio:131/177}
+.tt-story{width:100vw;height:100dvh;max-width:100vw;max-height:100dvh;border:0;border-radius:0;padding:0;inset:0;background:#000;color:#fff;overflow:hidden}
+.tt-story::before{content:"";position:absolute;inset:20px auto 70px;left:50%;transform:translateX(-50%);width:min(88vw,calc(100dvh * 9 / 16));background:linear-gradient(#70517f,#4b3d54);z-index:0}
+.tt-story::backdrop{background:#100b14}
+.tt-story-progress{position:absolute;z-index:2;top:max(8px,env(safe-area-inset-top));left:9px;right:9px;height:2px;background:#ffffff55;border-radius:2px;overflow:hidden}
+.tt-story-progress i{display:block;height:100%;width:100%;background:white;transform-origin:left;animation:story-progress 12s linear both}
+@keyframes story-progress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.tt-story-header{position:absolute;z-index:2;top:max(16px,env(safe-area-inset-top));left:12px;right:12px;display:flex;align-items:center;justify-content:space-between}
+#tiktok .tt-story-header button{color:white;background:none}.tt-story-account{display:flex;align-items:center;gap:7px;padding:0;font-size:13px}.tt-story-account img{width:28px;height:28px;border-radius:50%}.tt-story-account small{color:#ddd}
+.tt-story-art{position:absolute;left:50%;top:47.4%;transform:translate(-50%,-50%);width:52.5%;height:61.4%;object-fit:contain}
+.tt-story-caption{position:absolute;top:79.5%;left:0;right:0;text-align:center;font-size:15px;color:#fff}
+.tt-story-account{margin-right:auto}.tt-story-heart{font-size:28px!important}.tt-story-heart[aria-pressed=true]{color:#fe2c55!important}
+.tt-story-reply{position:absolute;z-index:2;left:16px;right:16px;bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:10px;margin:0}
+.tt-story-reply input{background:#ffffff22;color:white;border:1px solid #ffffff44;border-radius:24px;padding:12px 16px;min-width:0;flex:1;font-size:16px}
+.tt-story-reply input::placeholder{color:#eee}#tiktok .tt-story-reply button{color:white;padding:8px 13px}
+@media(max-width:480px){.tt-posts .tt-pinned,.tt-posts .tt-view-count{font-size:10px}.tt-story-ring .tt-profile-avatar{width:86px;height:86px}.tt-playlists{gap:5px}#tiktok .tt-playlists button{font-size:12px;padding:7px}}
+@media(prefers-reduced-motion:reduce){.tt-story-progress i{animation:none}}
+.tt-search-playlists{display:flex;gap:5px;overflow:auto;scrollbar-width:none;margin:8px 0}
+#tiktok .tt-search-playlists button{padding:4px 7px;background:#f3f3f3;border-radius:4px;font-size:11px;white-space:nowrap}
+.tt-featured-cards{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.tt-featured-cards button{position:relative;flex:0 0 37%;padding:0;overflow:hidden;border-radius:7px}
+.tt-featured-cards img{width:100%;aspect-ratio:131/190;object-fit:cover;display:block}
+.tt-featured-cards span{position:absolute;bottom:6px;left:6px;color:#fff;font-size:12px;text-shadow:0 1px 3px #000}
