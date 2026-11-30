@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   build-ipad:
-    runs-on: macos-latest
+    runs-on: macos-26-intel
     timeout-minutes: 25
     steps:
       - name: Checkout reviewed source
