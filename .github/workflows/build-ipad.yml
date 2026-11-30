@@ -1,0 +1,41 @@
+name: Build native iPad app
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - native-ipad-source.zip
+      - .github/workflows/build-ipad.yml
+
+permissions:
+  contents: read
+
+jobs:
+  build-ipad:
+    runs-on: xcode-27
+    timeout-minutes: 25
+    steps:
+      - name: Checkout reviewed source
+        uses: actions/checkout@v4
+      - name: Prepare native project and offline content
+        run: |
+          unzip -q native-ipad-source.zip -d native-ipad
+          node native-ipad/scripts/prepare-web.mjs "$GITHUB_WORKSPACE"
+      - name: Build and verify unsigned iPad application
+        run: bash native-ipad/scripts/build-unsigned.sh
+      - name: Store installable package for local signing
+        uses: actions/upload-artifact@v4
+        with:
+          name: PirateToken-iPad-unsigned
+          path: native-ipad/dist/
+          retention-days: 1
+          if-no-files-found: error
+      - name: Store build diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: PirateToken-iPad-build-logs
+          path: native-ipad/build-logs/
+          retention-days: 1
+          if-no-files-found: ignore
