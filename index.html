@@ -13,24 +13,29 @@
   window.addEventListener('pageshow', sync);
   fullscreen.addEventListener?.('change', sync);
 
-  let requested = false;
+  let requestPending = false;
+  const clearRequest = () => { requestPending = false; };
+  const syncFullscreen = () => { clearRequest(); sync(); };
+  document.addEventListener('fullscreenchange', syncFullscreen);
+  document.addEventListener('webkitfullscreenchange', syncFullscreen);
+  document.addEventListener('fullscreenerror', clearRequest);
+  document.addEventListener('webkitfullscreenerror', clearRequest);
   document.addEventListener('visibilitychange', () => {
-    if (document.hidden) requested = false;
+    if (document.hidden) clearRequest();
   });
   document.addEventListener('click', event => {
-    if (!event.isTrusted || requested || !(ios || navigator.standalone === true)) return;
+    if (!event.isTrusted || requestPending || !(ios || navigator.standalone === true)) return;
     if (document.fullscreenElement || document.webkitFullscreenElement) return;
     try {
       if (root.requestFullscreen && document.fullscreenEnabled) {
-        requested = true;
-        root.requestFullscreen({navigationUI:'hide'}).catch(() => { requested = false; });
+        requestPending = true;
+        Promise.resolve(root.requestFullscreen({navigationUI:'hide'})).then(clearRequest, clearRequest);
       } else if (root.webkitRequestFullscreen && document.webkitFullscreenEnabled !== false) {
-        requested = true;
+        requestPending = true;
         root.webkitRequestFullscreen();
       }
-    } catch { requested = false; }
+    } catch { clearRequest(); }
   }, true);
-  document.addEventListener('webkitfullscreenerror', () => { requested = false; });
 })();
 </script>
 <style>
